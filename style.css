@@ -1,0 +1,12 @@
+body {
+   font-family: "Poppins", sans-serif;
+}
+
+h2 {
+  color: #124;
+}
+
+blockquote {
+  font-size: 1rem;
+  line-height: 2;
+}
